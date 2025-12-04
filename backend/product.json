@@ -1,0 +1,258 @@
+[
+  {
+    "name": "Honda Activa 6G",
+    "username": "Ravi Kumar",
+    "price": 72000,
+    "type": "bike",
+    "details": "Good condition, single owner, well maintained.",
+    "image": "https://images.unsplash.com/photo-1617814076929-8a8c1d3fdb20"
+  },
+  {
+    "name": "Bajaj Pulsar 150",
+    "username": "Karan Singh",
+    "price": 85000,
+    "type": "bike",
+    "details": "2021 model, new battery, smooth engine.",
+    "image": "https://images.unsplash.com/photo-1621939514649-39d4f6f8dced"
+  },
+  {
+    "name": "Royal Enfield Classic 350",
+    "username": "Vignesh",
+    "price": 145000,
+    "type": "bike",
+    "details": "Excellent condition, only 12,000 km driven.",
+    "image": "https://images.unsplash.com/photo-1600612907145-46f1a5d3b3f7"
+  },
+  {
+    "name": "Maruti Swift VXi",
+    "username": "Anjali Mehta",
+    "price": 530000,
+    "type": "car",
+    "details": "2019 model, petrol, good mileage.",
+    "image": "https://images.unsplash.com/photo-1617814077038-23c361d52f9e"
+  },
+  {
+    "name": "Hyundai i20 Asta",
+    "username": "Deepak Sharma",
+    "price": 680000,
+    "type": "car",
+    "details": "Top-end variant with touchscreen and alloy wheels.",
+    "image": "https://images.unsplash.com/photo-1606220838311-1b9a17a26a46"
+  },
+  {
+    "name": "Mahindra Bolero",
+    "username": "Prakash Rao",
+    "price": 450000,
+    "type": "car",
+    "details": "Diesel, manual transmission, rugged and reliable.",
+    "image": "https://images.unsplash.com/photo-1603386329225-868f0ecb4bb3"
+  },
+  {
+    "name": "Sony Laptop",
+    "username": "Harini",
+    "price": 28000,
+    "type": "laptop",
+    "details": "Intel i5, 8GB RAM, 256GB SSD, good battery backup.",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8"
+  },
+  {
+    "name": "Dell Inspiron 15",
+    "username": "Sathish",
+    "price": 42000,
+    "type": "laptop",
+    "details": "i7 10th gen, 16GB RAM, 512GB SSD.",
+    "image": "https://images.unsplash.com/photo-1587202372775-98927e2d8d8a"
+  },
+  {
+    "name": "HP Pavilion Gaming",
+    "username": "Kishore",
+    "price": 60000,
+    "type": "laptop",
+    "details": "NVIDIA GTX 1650, 144Hz display, great condition.",
+    "image": "https://images.unsplash.com/photo-1555617117-08d9c52b9a06"
+  },
+  {
+    "name": "Samsung Galaxy S21",
+    "username": "Manoj",
+    "price": 35000,
+    "type": "mobile",
+    "details": "8GB RAM, 128GB storage, very good condition.",
+    "image": "https://images.unsplash.com/photo-1611605698335-8a98f1b22c9b"
+  },
+  {
+    "name": "iPhone 12",
+    "username": "Aarthi",
+    "price": 48000,
+    "type": "mobile",
+    "details": "128GB variant, battery health 90%.",
+    "image": "https://images.unsplash.com/photo-1610792515318-99b18d1c0b51"
+  },
+  {
+    "name": "OnePlus 9 Pro",
+    "username": "Vikram",
+    "price": 42000,
+    "type": "mobile",
+    "details": "Snapdragon 888, 65W fast charging.",
+    "image": "https://images.unsplash.com/photo-1611078489935-34d7b70cf0cf"
+  },
+  {
+    "name": "Dining Table Set",
+    "username": "Meena",
+    "price": 12000,
+    "type": "kitchen",
+    "details": "4 seater wooden dining table, minimal scratches.",
+    "image": "https://images.unsplash.com/photo-1598300057537-e8df01b22d4e"
+  },
+  {
+    "name": "Prestige Mixer Grinder",
+    "username": "Suresh",
+    "price": 2500,
+    "type": "kitchen",
+    "details": "3 jars, 750W motor, lightly used.",
+    "image": "https://images.unsplash.com/photo-1586201375761-83865001e17d"
+  },
+  {
+    "name": "IFB Microwave Oven",
+    "username": "Lakshmi",
+    "price": 6000,
+    "type": "kitchen",
+    "details": "Convection model, 25L capacity.",
+    "image": "https://images.unsplash.com/photo-1616627565243-59d1f3b94d8a"
+  },
+  {
+    "name": "3BHK House for Rent",
+    "username": "Rohit",
+    "price": 18000,
+    "type": "house",
+    "details": "Near Anna Nagar, Chennai. Semi-furnished with parking.",
+    "image": "https://images.unsplash.com/photo-1568605114967-8130f3a36994"
+  },
+  {
+    "name": "2BHK Apartment for Sale",
+    "username": "Devi",
+    "price": 4200000,
+    "type": "house",
+    "details": "Newly built flat with modular kitchen and balcony.",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
+  },
+  {
+    "name": "Fish Tank 3ft",
+    "username": "Mohan",
+    "price": 3500,
+    "type": "fish_tank",
+    "details": "With filter and light, 3ft long tank.",
+    "image": "https://images.unsplash.com/photo-1501004318641-b39e6451bec6"
+  },
+  {
+    "name": "Aquarium Stand with Cover",
+    "username": "Vijaya",
+    "price": 2500,
+    "type": "fish_tank",
+    "details": "Metal stand with glass cover, used 6 months.",
+    "image": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa"
+  },
+  {
+    "name": "Truck Ashok Leyland 2016",
+    "username": "Saravanan",
+    "price": 780000,
+    "type": "truck",
+    "details": "Diesel, good engine, single owner, used for goods transport.",
+    "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70"
+  },
+  {
+    "name": "Eicher Lorry 2015",
+    "username": "Murugan",
+    "price": 650000,
+    "type": "truck",
+    "details": "Heavy-duty lorry, working condition, new tyres.",
+    "image": "https://images.unsplash.com/photo-1529070538774-1843cb3265df"
+  },
+  {
+    "name": "Office Chair",
+    "username": "Kavitha",
+    "price": 2500,
+    "type": "others",
+    "details": "Ergonomic chair with adjustable height.",
+    "image": "https://images.unsplash.com/photo-1598300057537-e8df01b22d4e"
+  },
+  {
+    "name": "Ceiling Fan",
+    "username": "Kumar",
+    "price": 1000,
+    "type": "others",
+    "details": "Crompton fan, good condition, brown color.",
+    "image": "https://images.unsplash.com/photo-1606813908880-0b4cc9c6f9ba"
+  },
+  {
+    "name": "Bookshelf",
+    "username": "Anu",
+    "price": 1800,
+    "type": "others",
+    "details": "Wooden 4-shelf rack, good finish.",
+    "image": "https://images.unsplash.com/photo-1505691723518-36a1e9c6d1b4"
+  },
+  {
+    "name": "Cooking Gas Stove",
+    "username": "Anita",
+    "price": 2200,
+    "type": "kitchen",
+    "details": "2-burner stainless steel stove, working perfectly.",
+    "image": "https://images.unsplash.com/photo-1603394630850-26e86a236a3d"
+  },
+  {
+    "name": "Samsung Refrigerator",
+    "username": "Bala",
+    "price": 13000,
+    "type": "kitchen",
+    "details": "Double door fridge, 250L capacity, frost-free.",
+    "image": "https://images.unsplash.com/photo-1621263763061-7d7b0b86d5a3"
+  },
+  {
+    "name": "LG Washing Machine",
+    "username": "Kavi",
+    "price": 11000,
+    "type": "kitchen",
+    "details": "Front load, fully automatic, energy efficient.",
+    "image": "https://images.unsplash.com/photo-1578916171728-46686eac8d58"
+  },
+  {
+    "name": "Tata Nexon",
+    "username": "Ramesh",
+    "price": 850000,
+    "type": "car",
+    "details": "Diesel automatic, 2021 model.",
+    "image": "https://images.unsplash.com/photo-1617814076929-8a8c1d3fdb20"
+  },
+  {
+    "name": "Suzuki Access 125",
+    "username": "Ravi",
+    "price": 72000,
+    "type": "bike",
+    "details": "Scooter, smooth pickup, 2020 model.",
+    "image": "https://images.unsplash.com/photo-1611605698335-8a98f1b22c9b"
+  },
+  {
+    "name": "iPhone 13 Pro",
+    "username": "Vishal",
+    "price": 62000,
+    "type": "mobile",
+    "details": "256GB variant, 92% battery health.",
+    "image": "https://images.unsplash.com/photo-1631531622305-94a1dfd6f99b"
+  },
+  {
+    "name": "HP Laser Printer",
+    "username": "Kumar",
+    "price": 5000,
+    "type": "others",
+    "details": "Working condition, WiFi printing enabled.",
+    "image": "https://images.unsplash.com/photo-1587202372775-98927e2d8d8a"
+  },
+  {
+    "name": "Fish Aquarium 5ft",
+    "username": "Selvi",
+    "price": 5500,
+    "type": "fish_tank",
+    "details": "With light and filter, large glass tank.",
+    "image": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa"
+  }
+]
